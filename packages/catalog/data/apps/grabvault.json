@@ -5,24 +5,25 @@
 	"author": "yiicooi",
 	"kind": "native",
 	"platforms": [
-		"win"
+		"win",
+		"mac"
 	],
 	"group": "system",
 	"url": "https://github.com/yiicooi/GrabVault",
 	"repo": "yiicooi/GrabVault",
 	"summary": {
-		"en": "A local clipboard history and screenshot tool for Windows, with annotation and offline OCR.",
-		"zh-CN": "Windows 本地剪贴板历史与截图工具，支持截图标注和离线 OCR。",
-		"zh-TW": "Windows 本機剪貼簿歷史與截圖工具，支援截圖標註和離線 OCR。",
-		"ja": "Windows 向けのクリップボード履歴・画面キャプチャツール。注釈とオフライン OCR 付き。",
-		"ko": "Windows용 로컬 클립보드 기록·스크린샷 도구. 주석 달기와 오프라인 OCR 지원."
+		"en": "A local clipboard history and screenshot tool for Windows and macOS, with annotation and offline OCR.",
+		"zh-CN": "Windows 与 macOS 本地剪贴板历史与截图工具，支持截图标注和离线 OCR。",
+		"zh-TW": "Windows 與 macOS 本機剪貼簿歷史與截圖工具，支援截圖標註和離線 OCR。",
+		"ja": "Windows・macOS 向けのクリップボード履歴・画面キャプチャツール。注釈とオフライン OCR 付き。",
+		"ko": "Windows·macOS용 로컬 클립보드 기록·스크린샷 도구. 주석 달기와 오프라인 OCR 지원."
 	},
 	"description": {
-		"en": "A clipboard history and screenshot tool drawn with MyGo's native UI, with no web view. It keeps copied text and images with search, favorites, pins and notes, annotates captures with arrows, text and mosaic, and reads Chinese and English from them with offline OCR, all stored locally. Releases are for Windows x64; macOS and Linux build from source but cannot take screenshots yet and are not yet verified.",
-		"zh-CN": "用 MyGo 原生 UI 绘制的剪贴板历史与截图工具，不依赖 Web 视图。它记录复制过的文字和图片，可搜索、收藏、置顶和备注；截图可用箭头、文字和马赛克标注，并能离线识别其中的中英文，数据全部保存在本地。发布包仅面向 Windows x64；macOS 与 Linux 可从源码构建，但尚未实机验证，也还不能截图。",
-		"zh-TW": "用 MyGo 原生 UI 繪製的剪貼簿歷史與截圖工具，不依賴 Web 視圖。它記錄複製過的文字和圖片，可搜尋、收藏、釘選和備註；截圖可用箭頭、文字和馬賽克標註，並能離線辨識其中的中英文，資料全部存放在本機。發布套件僅提供 Windows x64；macOS 與 Linux 可從原始碼建置，但尚未實機驗證，也還不能截圖。",
-		"ja": "MyGo のネイティブ UI で描かれたクリップボード履歴・画面キャプチャツールで、Web ビューは使いません。コピーしたテキストや画像を記録し、検索、お気に入り、ピン留め、メモができます。キャプチャには矢印、テキスト、モザイクで注釈を入れられ、中国語と英語の文字をオフラインで認識します。データはすべてローカルに保存されます。配布パッケージは Windows x64 向けのみで、macOS と Linux はソースからビルドできますが、実機での検証はまだで、画面キャプチャも未実装です。",
-		"ko": "MyGo의 네이티브 UI로 그린 클립보드 기록·스크린샷 도구로, 웹 뷰를 쓰지 않습니다. 복사한 텍스트와 이미지를 기록해 검색, 즐겨찾기, 고정, 메모를 할 수 있고, 캡처에 화살표, 텍스트, 모자이크로 주석을 달며 그 안의 중국어와 영어를 오프라인으로 인식합니다. 데이터는 모두 로컬에 저장됩니다. 배포판은 Windows x64용뿐이며, macOS와 Linux는 소스에서 빌드할 수 있지만 아직 실기기 검증 전이고 스크린샷 기능도 없습니다."
+		"en": "A clipboard history and screenshot tool drawn with MyGo's native UI, with no web view. It keeps copied text, images, files and folders with search, favorites, pins and notes, highlights copied code, annotates captures with rectangles, arrows, text and mosaic, and reads Chinese and English from them with offline OCR (PP-OCRv6 on Windows, Apple Vision on macOS), all stored locally. Releases cover Windows x64 and macOS 14+, with an Intel build not yet verified on real hardware; Linux builds from source but cannot take screenshots yet and is not yet verified.",
+		"zh-CN": "用 MyGo 原生 UI 绘制的剪贴板历史与截图工具，不依赖 Web 视图。它记录复制过的文字、图片、文件和文件夹，可搜索、收藏、置顶和备注，并高亮预览代码；截图可用矩形、箭头、文字和马赛克标注，并能离线识别其中的中英文（Windows 用 PP-OCRv6，macOS 用 Apple Vision），数据全部保存在本地。发布包面向 Windows x64 与 macOS 14+，其中 Intel 版尚未实机验证；Linux 可从源码构建，但尚未验证，也还不能截图。",
+		"zh-TW": "用 MyGo 原生 UI 繪製的剪貼簿歷史與截圖工具，不依賴 Web 視圖。它記錄複製過的文字、圖片、檔案和資料夾，可搜尋、收藏、釘選和備註，並醒目顯示預覽程式碼；截圖可用矩形、箭頭、文字和馬賽克標註，並能離線辨識其中的中英文（Windows 使用 PP-OCRv6，macOS 使用 Apple Vision），資料全部存放在本機。發布套件面向 Windows x64 與 macOS 14+，其中 Intel 版尚未實機驗證；Linux 可從原始碼建置，但尚未驗證，也還不能截圖。",
+		"ja": "MyGo のネイティブ UI で描かれたクリップボード履歴・画面キャプチャツールで、Web ビューは使いません。コピーしたテキスト、画像、ファイル、フォルダを記録し、検索、お気に入り、ピン留め、メモができ、コードはハイライトしてプレビューします。キャプチャには四角形、矢印、テキスト、モザイクで注釈を入れられ、中国語と英語の文字をオフラインで認識します（Windows は PP-OCRv6、macOS は Apple Vision）。データはすべてローカルに保存されます。配布パッケージは Windows x64 と macOS 14+ 向けで、Intel 版はまだ実機で検証されていません。Linux はソースからビルドできますが、画面キャプチャは未実装で、検証もまだです。",
+		"ko": "MyGo의 네이티브 UI로 그린 클립보드 기록·스크린샷 도구로, 웹 뷰를 쓰지 않습니다. 복사한 텍스트, 이미지, 파일, 폴더를 기록해 검색, 즐겨찾기, 고정, 메모를 할 수 있고, 코드는 강조해 미리 봅니다. 캡처에 사각형, 화살표, 텍스트, 모자이크로 주석을 달며 그 안의 중국어와 영어를 오프라인으로 인식합니다(Windows는 PP-OCRv6, macOS는 Apple Vision). 데이터는 모두 로컬에 저장됩니다. 배포판은 Windows x64와 macOS 14+용이며, Intel 빌드는 아직 실기기에서 검증되지 않았습니다. Linux는 소스에서 빌드할 수 있지만 스크린샷 기능이 없고 아직 검증 전입니다."
 	},
 	"icon": {
 		"file": "grabvault.webp"
